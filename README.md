@@ -22,7 +22,7 @@ O **Sistema RETINA (Real Time Navigation)** resolve esse cenário por meio de um
 ![Diagrama de Sistema RETINA](assets/arquitetura-do-sistema.png)
 
 ### 2. Detalhamento Interno da VPC (Microsserviços)
-![Diagrama de Microsserviços VPC](assets/microserviços-vpc.png)
+![Diagrama de Microsserviços VPC](assets/microservicos-vpc.png)
 
 ---
 
