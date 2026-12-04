@@ -102,4 +102,4 @@ O sistema aplica criptografia em trânsito (**HTTPS / TLS 1.2+**), criptografia 
 
 
 
-* 📄 **[Acessar / Baixar Documentação Completa (PDF)]](Documentacao-RETINA-AWS.pdf)**
+* 📄 **[Acessar / Baixar Documentação Completa (PDF)](Documentacao-RETINA-AWS.pdf)**
