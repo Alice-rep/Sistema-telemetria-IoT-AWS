@@ -99,3 +99,5 @@ O sistema aplica criptografia em trânsito (**HTTPS / TLS 1.2+**), criptografia 
 ## 📄 Contexto Acadêmico
 * **Autora:** Alice de Almeida Pimenta
 * **Disciplina:** Sistemas Distribuídos (Projeto A3 — Trilha AWS Cloud Foundations)
+
+* [Acessar / Baixar Documentação Completa (PDF)](Documentacao-RETINA-AWS.pdf)**
