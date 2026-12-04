@@ -6,13 +6,21 @@ Projeto de arquitetura de sistemas distribuídos focado no rastreamento e monito
 
 ---
 
-## 🎯 Visão Geral e Problema
+## 🎯 O Desafio e Contexto do Projeto
 
-Empresas de logística com milhares de veículos enfrentam desafios críticos de concorrência, latência e disponibilidade ao coletar dados contínuos de sensores IoT (localização, temperatura da carga, velocidade).
+Este projeto nasceu como um desafio de arquitetura de soluções baseado na trilha **AWS Cloud Foundations** (Sistemas Distribuídos). 
 
-O **Sistema RETINA (Real Time Navigation)** resolve esse cenário por meio de uma arquitetura híbrida (Edge + Cloud) dividida em duas aplicações principais:
-* **RETINA Driver:** Aplicativo embarcado para motoristas que exibe o estado da conexão, latência em tempo real, histórico de retentativas (*retries*), telemetria da carga e canal direto com o suporte.
+**O Cenário:** Uma empresa de logística precisava modernizar seu sistema de rastreamento de frotas, saindo de um modelo tradicional para uma arquitetura distribuída baseada em microsserviços. O sistema deveria:
+* Receber telemetria contínua via **HTTP/HTTPS** de milhares de sensores IoT embarcados em veículos corporativos.
+* Processar os dados de forma paralela, absorvendo picos repentinos de tráfego (como o início do turno da frota) sem degradação.
+* Garantir armazenamento distribuído e não relacional (**NoSQL**) de alta vazão para coordenadas e métricas em tempo real.
+* Aplicar boas práticas de segurança em nuvem seguindo o **Modelo de Responsabilidade Compartilhada da AWS**.
+
+### 💡 A Solução: Sistema RETINA
+Para atender a esses requisitos, foi projetada uma arquitetura híbrida (**Edge + Cloud**) dividida em duas frentes operacionais:
+* **RETINA Driver:** Aplicativo embarcado para motoristas que exibe estado da conexão, latência em tempo real, histórico de retentativas (*retries*), telemetria da carga e canal direto com o suporte.
 * **RETINA Support:** Painel operacional para a equipe de suporte monitorar a saúde da frota, responder chamados e analisar pacotes suspeitos ou malformados sinalizados pelo **Amazon CloudWatch**.
+
 
 ---
 
